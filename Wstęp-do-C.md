@@ -11,7 +11,7 @@ C jest językiem bardzo wydajnym (zakładając, że kod jest napisany prawidłow
 * gry
 * mikrokontrolery (elektronika)
 
-Ponadto język C jest powszechnie wykorzystywany jako **pierwszy jeżyk podczas nauki programowania**. Istotną zaletą - przeklinaną przez studentów - jest jego trudność i brak możliwości zaimportowania rozwiązania jak ma to miejsce np. w języku Python. O ile samych programistów C jest niewielu to osoba znająca podstawy języka C nie powinna mieć problemu z przejściem na prostsze języki programowania.
+Ponadto język C jest powszechnie wykorzystywany jako **pierwszy język podczas nauki programowania**. Istotną zaletą - przeklinaną przez studentów - jest jego trudność i brak możliwości zaimportowania rozwiązania jak ma to miejsce np. w języku Python. O ile samych programistów C jest niewielu to osoba znająca podstawy języka C nie powinna mieć problemu z przejściem na prostsze języki programowania - np. Python.
 
 ### Uruchamianie programów napisanych w C
 
