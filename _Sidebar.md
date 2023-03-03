@@ -1,3 +1,3 @@
-[[Home]] 
-[[Wstęp do C]] 
-[[Kompilacja]] 
+* [[Home]] 
+* [[Wstęp do C]] 
+* [[Kompilacja]] 
