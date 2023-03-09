@@ -7,7 +7,6 @@ Najprostszy kod jaki można napisać w C wygląda mniej więcej tak:
 Taki kod nie zrobi w zasadzie nic:
 1. Mamy zdefiniowaną funkcję `main` która zwraca coś typu `int` i nie przyjmuje żadnych argumentów bo `void`.
 1. Poniżej deklaracji funkcji, w nawiasach klamrowych `{}` znajduje się ciało funkcji - w tym wypadku `return 0` czyli zwróć liczbę 0. Kluczowy jest `;` kończący polecenie o czym niżej.
-# Najprostsze programy
 
 Żeby napisać kod, który cokolwiek robi potrzebne będą jakieś podstawowe instrukcje. Do tego użyjemy biblioteki `stdio.h` - **ST**an**D**ard **I**nput **O**utput. Taką bibliotekę znajdziecie zaimportowaną na początku każdego kodu w C:
 
