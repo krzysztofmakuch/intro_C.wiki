@@ -1,3 +1,4 @@
+<
 #include <stdio.h>
 
 int main(void)
@@ -7,3 +8,4 @@ int main(void)
         scanf("%d", &age);
         printf("you are %d\n", age);
 }
+>
