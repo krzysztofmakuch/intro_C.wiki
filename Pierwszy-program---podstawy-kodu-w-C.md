@@ -1,9 +1,9 @@
-Chyba najprostszy kod jaki można napisać w C będzie wyglądał tak:
+Najprostszy kod jaki można napisać w C wygląda mniej więcej tak:
 
     int main(void) 
     {return 0}
 
-Taki kod nie zrobi w zasadzie nic. Mamy tutaj zdefiniowaną funkcję <main> która zwraca typ <int> i nie przyjmuje żadnych argumentów bo <void>. W nawiasach klamrowych znajduje się ciało funkcji - w tym wypadku <return 0> czyli zwróć liczbę 0.
+Taki kod nie zrobi w zasadzie nic. Mamy tutaj zdefiniowaną funkcję `main` która zwraca coś typu `int` i nie przyjmuje żadnych argumentów bo `void`. Poniżej deklaracji funkcji, w nawiasach klamrowych `{}` znajduje się ciało funkcji - w tym wypadku `return 0` czyli zwróć liczbę 0.
 
 
     #include <stdio.h>
