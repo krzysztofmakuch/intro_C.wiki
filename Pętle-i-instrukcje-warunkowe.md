@@ -2,6 +2,8 @@
 
 # Pętle
 
-## while
 ## for
+
+## while
+
 ## do while
