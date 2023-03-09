@@ -27,7 +27,7 @@ Dzięki bibliotece standardowej możemy np. wypisać coś na ekran:
 
 # Organizacja kodu w C
 ## Funkcja main
-Każdy program w C **musi** mieć funkcję, która nazywa się `main` i zwraca liczbę całkowitą `int`. Funkcja `main` to funkcja specjalna, pierwsza którą program wykona podczas uruchamiania. Po wykonaniu funkcja `main` zawsze zwróci jakąś liczbę dlatego można pominąć `return` na końcu funkcji `main` - **tylko** na końcu funkcji main. Na Unixach jeżeli funkcja wykonała się poprawnie to zwraca 0, jeżeli nie to -1.
+Każdy program w C **musi** mieć funkcję, która nazywa się `main` i zwraca liczbę całkowitą `int`. Funkcja `main` to funkcja specjalna, Wasza pierwsza którą program wykona podczas uruchamiania. Po wykonaniu funkcja `main` zawsze zwróci jakąś liczbę dlatego można pominąć `return` na końcu funkcji `main` - **tylko** na końcu funkcji main. Na Unixach jeżeli funkcja wykonała się poprawnie to zwraca 0, jeżeli nie to -1.
 
 Istnieje kilka sposobów pisania funkcji `main`:
 ### Poprawne funkcje main
@@ -53,7 +53,7 @@ Istnieje kilka sposobów pisania funkcji `main`:
         void main()
         {}
 
-1. main zwraca nie wiadomo co i nie/przyjmuje coś - to zadziała w C89, ale obecnie nie powinno
+1. `main` zwraca nie wiadomo co i nie/przyjmuje coś - to zadziała w C89, ale obecnie nie powinno
 
         main()
         {}
