@@ -26,6 +26,8 @@ Dzięki bibliotece standardowej możemy np. wypisać coś na ekran:
     }
 
 # Organizacja kodu w C
+## Funkcja main
+Każdy program w C **musi** mieć funkcję, która nazywa się `main`. Funkcja `main` to funkcja specjalna, pierwsza której szuka kompilator.
 ## `;`
 Jak widzieliśmy punkt wyżej każda linia/polecenie musi w C kończyć się średnikiem. Jeżeli ktoś programuje w Pythonie to wie, że koniec linii oznacza tam koniec polecenia - w C tą właśnie rolę pełni średnik. Absolutnie możliwe jest napisanie całego programu w C w jednej linijce, jednak program taki byłby kompletnie nieczytelny. O dobrych praktykach programowania piszę w osobnym rozdziale.
 ## Bloki wykonawcze
