@@ -58,7 +58,7 @@ Istnieje kilka sposobów pisania funkcji `main`:
         main()
         {}
 
-## Średnik `;`
-Jak widzieliśmy punkt wyżej każda linia/polecenie musi w C kończyć się średnikiem. Jeżeli ktoś programuje w Pythonie to wie, że koniec linii oznacza tam koniec polecenia - w C tą właśnie rolę pełni średnik. Absolutnie możliwe jest napisanie całego programu w C w jednej linijce, jednak program taki byłby kompletnie nieczytelny. O dobrych praktykach programowania piszę w osobnym rozdziale.
 ## Bloki wykonawcze
-Jak widzimy blok wykonawczy w C musi być zorganizowany w nawiasie klamrowym `{}`. To będzie dotyczyło nie tylko ciała funkcji, ale też np. warunków i pętli. Tutaj znowu przez analogię - w języku Python tą samą funkcję pełnią wcięcia. Jak ustaliliśmy punkt wyżej **wcięcia w C nie mają żadnego znaczenie dla kompilatora** i olbrzymie dla czytelności kodu.
+Jak widzimy blok wykonawczy w C musi być zorganizowany w nawiasie klamrowym `{}`. To będzie dotyczyło nie tylko ciała funkcji, ale też np. warunków i pętli (o których dalej). Tutaj znowu przez analogię - w języku Python tą samą rolę pełnią wcięcia. **Wcięcia w C nie mają żadnego znaczenie dla kompilatora** za to olbrzymie dla czytelności kodu.
+## Średnik `;`
+Jak widzieliśmy wyżej każda linia/polecenie musi w C kończyć się średnikiem. Jeżeli ktoś programuje w Pythonie to wie, że koniec linii oznacza tam koniec polecenia - w C tą właśnie rolę pełni średnik. Absolutnie możliwe jest napisanie całego programu w C w jednej linijce, jednak program taki byłby kompletnie nieczytelny. O dobrych praktykach programowania piszę w osobnym rozdziale.
