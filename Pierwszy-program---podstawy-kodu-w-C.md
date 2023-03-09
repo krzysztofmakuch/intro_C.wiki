@@ -1,11 +1,17 @@
-<
-#include <stdio.h>
+Chyba najprostszy kod jaki można napisać w C będzie wyglądał tak:
 
-int main(void)
-{
-        int age = 0;
-        printf("how old are you? ");
-        scanf("%d", &age);
-        printf("you are %d\n", age);
-}
->
+    int main(void) 
+    {return 0}
+
+Taki kod nie zrobi w zasadzie nic. Mamy tutaj zdefiniowaną funkcję <main> która zwraca typ <int> i nie przyjmuje żadnych argumentów bo <void>. W nawiasach klamrowych znajduje się ciało funkcji - w tym wypadku <return 0> czyli zwróć liczbę 0.
+
+
+    #include <stdio.h>
+    
+    int main(void)
+    {
+            int age = 0;
+            printf("how old are you? ");
+            scanf("%d", &age);
+            printf("you are %d\n", age);
+    }
