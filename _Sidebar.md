@@ -1,5 +1,7 @@
 * [[Home]] 
 * [[Wstęp do C]] 
-* [[Pierwszy program]]
+* [Pierwszy program i podstawy kodu w C](https://github.com/krzysztofmakuch/intro_C/wiki/Pierwszy-program-i-podstawy-kodu-w-C)
 * [[Kompilacja]] 
-* [[Dobre praktyki]]
+* [Dobre praktyki w programowaniu](https://github.com/krzysztofmakuch/intro_C/wiki/Dobre-praktyki-w-programowaniu)
+* [Typy zmiennych](https://github.com/krzysztofmakuch/intro_C/wiki/Typy-zmiennych)
+* [Pętle i instrukcje warunkowe](https://github.com/krzysztofmakuch/intro_C/wiki/P%C4%99tle-i-instrukcje-warunkowe)
