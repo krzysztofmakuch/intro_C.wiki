@@ -1,3 +1,5 @@
 * [[Home]] 
 * [[Wstęp do C]] 
+* [[Pierwszy program]]
 * [[Kompilacja]] 
+* [[Dobre praktyki]]
