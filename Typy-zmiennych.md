@@ -21,4 +21,7 @@ Zmienna typu znakowego. W C nie ma 'słów', tylko pojedyncze znaki. Zmienna typ
 Specjalny typ zmiennych. Oznacza tyle, że nie ma wartości. Używany przy deklaracji funkcji i tablic - o czym w dalszej części kursu.
 
 ***
-Jak widzicie w C mamy sporo typów zmiennych, które w zasadzie sprowadzają się do liczb. Nie powinno być zaskoczeniem, że możemy je między sobą zamieniać.
+Jak widzicie w C mamy sporo typów zmiennych, które w zasadzie sprowadzają się do liczb. Nie powinno być zaskoczeniem, że możemy je między sobą zamieniać. Jeżeli to możliwe to staramy się unikać działań na liczbach zmiennoprzecinkowych ponieważ są one przedstawiane w systemie dwójkowym, co może (ale nie musi) (ale jednak może) skutkować błędami w zaokrągleniach. Krótkie wyjaśnienie:
+https://stackoverflow.com/questions/28512650/strange-output-when-using-float-instead-of-double
+Długie (na prawdę długie) wyjaśnienie:
+https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html
