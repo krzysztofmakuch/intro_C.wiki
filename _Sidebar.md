@@ -5,4 +5,4 @@
 * [Dobre praktyki w programowaniu](https://github.com/krzysztofmakuch/intro_C/wiki/Dobre-praktyki-w-programowaniu)
 * [Typy zmiennych](https://github.com/krzysztofmakuch/intro_C/wiki/Typy-zmiennych)
 * [Pętle i instrukcje warunkowe](https://github.com/krzysztofmakuch/intro_C/wiki/P%C4%99tle-i-instrukcje-warunkowe)
-[Tablice](https://github.com/krzysztofmakuch/intro_C/wiki/Tablice)
+* [Tablice](https://github.com/krzysztofmakuch/intro_C/wiki/Tablice)
