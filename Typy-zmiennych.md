@@ -24,17 +24,22 @@ Specjalny typ zmiennych. Oznacza tyle, że nie ma wartości. Używany przy dekla
 Jak widzicie w C mamy sporo typów zmiennych, które w zasadzie sprowadzają się do liczb. Nie powinno być zaskoczeniem, że możemy je między sobą zamieniać. Są dwa sposoby rzutowania:
 
 ### Implicit type casting - czyli niejawne
-float x = 5.6;
-int a = x;
+    float x = 5.6;
+    int a = x;
 
 ### Explicit type casting - czyli jawne
-float x = 5.6;
-int a = int(x) + 3;
+    float x = 5.6;
+    int a = int(x) + 3;
 
-Przykłady mówią same za siebie. Należy pamiętać, że rzutując zmienne możemy tracić dane. Np. w/w przy zamianie float na int dochodzi do pewnego zaokrąglenia.
+Przykłady mówią same za siebie. Należy pamiętać, że rzutując zmienne możemy tracić dane. Np. w/w przy zamianie float na int dochodzi do pewnego zaokrąglenia. Oczywiście nie każdy typ zmiennych można rzutować - np. `char` ma swoją reprezentację w `int`, ale nie we `float`.
+Więcej na temat konwersji typów np. tutaj:
+https://www.geeksforgeeks.org/type-conversion-c/
 
 # Arytmetyka, a typy zmiennych
-Jeżeli to możliwe to staramy się unikać działań na liczbach zmiennoprzecinkowych ponieważ są one przedstawiane w systemie dwójkowym, co może (ale nie musi) (ale jednak może) skutkować błędami w zaokrągleniach. Krótkie wyjaśnienie:
+Jeżeli to możliwe to staramy się unikać działań na liczbach zmiennoprzecinkowych ponieważ są one przedstawiane w systemie dwójkowym, co może (ale nie musi) (ale jednak może) skutkować błędami w zaokrągleniach. 
+
+Krótkie wyjaśnienie:
 https://stackoverflow.com/questions/28512650/strange-output-when-using-float-instead-of-double
+
 Długie (na prawdę długie) wyjaśnienie:
 https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html
