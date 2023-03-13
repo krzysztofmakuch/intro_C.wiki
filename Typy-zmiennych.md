@@ -29,7 +29,7 @@ Jak widzicie w C mamy sporo typów zmiennych, które w zasadzie sprowadzają si�
 
 ### Explicit type casting - czyli jawne
     float x = 5.6;
-    int a = int(x) + 3;
+    int a = (int)x + 3;
 
 Przykłady mówią same za siebie. Należy pamiętać, że rzutując zmienne możemy tracić dane. Np. w/w przy zamianie float na int dochodzi do pewnego zaokrąglenia. Oczywiście nie każdy typ zmiennych można rzutować - np. `char` ma swoją reprezentację w `int`, ale nie we `float`.
 Więcej na temat konwersji typów np. tutaj:
