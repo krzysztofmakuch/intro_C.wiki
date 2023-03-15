@@ -42,6 +42,7 @@ Pętla o strukturze: for( `zaczynając od`; `dopóki prawda`; `zmieniając itera
     {
         printf("%d\n", i);
     }
+
     
 ## Iteratory i operatory inkrementacji
 `++i` to operator pre-inkrementacji - czyli 1 najpierw jest dodawana i zwiększa `i`, a potem wartość wyrażenia jest zwracana. `i++` to operator post-inkrementacji - czyli najpierw jest zwracana wartość `i`, a potem dopiero dodawane jest 1 do wartości `i`. Opis jest zawikłany, proszę spojrzeć w tabelę poniżej.
@@ -54,3 +55,5 @@ Pętla o strukturze: for( `zaczynając od`; `dopóki prawda`; `zmieniając itera
 Teraz proszę pomyśleć o tym w kontekście pętli `for`. To `for(i=0, i<4, i = i+1)` jest równoważne temu `for(i=0, i<4, i = ++i)`. Co więcej oba są równoważne temu `for(i=0, i<4, ++i)` oraz temu `for(i=0, i<4, i++)`.
 
 Ale `for(i=0, i<4, i = ++i)` zawiesi pętlę w nieskończoność, bo za `i` podstawiamy cały czas tą samą wartość przed zmianą - a więc wartość `i = 0` i nie ulega zmianie mimo zastosowania operatora (tabela).
+
+--i oraz i-- działają analogicznie, ale zmniejszają wartość iteratora o 1.
