@@ -1,0 +1,1 @@
+A to już chyba dr MM Wam opowie.
