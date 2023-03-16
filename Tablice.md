@@ -33,7 +33,7 @@ lub
 
 `int *arr = {2,1,5}`
 
-Pozycja gwiazdki nie ma znaczenia, kompilator rozumie, że chodzi o wskaźnik. Ograniczenie jest tutaj oczywiste - nie można utworzyć 3-elementowej tablicy wypełnionej zerami. Niemniej jest to bardzo ważne, ponieważ tablice można tworzyć jeszcze w jeden, znacznie bardziej przydatny sposób.
+Pozycja gwiazdki nie ma znaczenia, kompilator rozumie, że chodzi o wskaźnik. Ograniczenie jest tutaj oczywiste - nie można utworzyć 3-elementowej tablicy wypełnionej zerami. Niemniej jest to bardzo ważne, ponieważ tablice można tworzyć jeszcze w inny, bardziej przydatny sposób.
 
 
 
