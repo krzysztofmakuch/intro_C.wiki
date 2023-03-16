@@ -19,7 +19,9 @@ Tablica `float`-ów o wielkości 5 elementów. Teoretycznie taka tablica powinna
 `float arr[5] = {0} `
 
 ## Tablica jako wskaźnik
-Znamy już 3 sposoby prostej inicjalizacji tablic. Ale sama tablica nie jest typem zmiennej, a jedynie zbiera zmienne, ułożone w pamięci jedna po drugiej. Wołając na tablicę tak na prawdę wołamy na adres pierwszego elementu w pamięci. Dzięki temu, że w tablicy jest tylko jeden typ zmiennych to `arr[3]` typu `int` (pamiętamy, że int ma 2B wielkości) zawsze wskaże na adres pierwszego elementu + 3*2B.
+Znamy już 3 sposoby prostej inicjalizacji tablic. Ale sama tablica nie jest typem zmiennej, a jedynie zbiera zmienne, ułożone w pamięci jedna po drugiej. Wołając na tablicę tak na prawdę wołamy na adres pierwszego elementu w pamięci. Dzięki temu, że w tablicy jest tylko jeden typ zmiennych to `arr[3]` typu `int` (załózmy, że int ma 2B wielkości) zawsze wskaże na adres pierwszego elementu + 3*2B.
+
+
   
 Adresy w pamięci opisane są przez tzw. wskaźniki, które w kodzie C oznaczone są gwiazdkami `*` . Więcej o nich dowiecie się w dalszej części kursu, na razie warto zapamiętać, że pierwszy element tablicy to wskaźnik na tablicę. Dlatego tablicę można zapisać zamiast nawiasami to w taki sposób:
 
