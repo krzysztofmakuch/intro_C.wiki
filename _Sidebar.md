@@ -6,3 +6,4 @@
 * [Typy zmiennych](https://github.com/krzysztofmakuch/intro_C/wiki/Typy-zmiennych)
 * [Pętle i instrukcje warunkowe](https://github.com/krzysztofmakuch/intro_C/wiki/P%C4%99tle-i-instrukcje-warunkowe)
 * [Tablice 1](https://github.com/krzysztofmakuch/intro_C/wiki/Tablice)
+* [Praca z funkcjami](https://github.com/krzysztofmakuch/intro_C/wiki/Praca-z-funkcjami)
