@@ -3,7 +3,7 @@ Zmienne zapisywane są w pamięci komputera. Zależnie od typu oraz maszyny na k
 1 B = 8 b 
 Dane w komputerze zapisywane są w systemie dwójkowym, tzn. coś jest albo nie ma - 1 albo 0. Dlatego jeżeli zmienna zajmuje 8b to można mieć 2^8=256 kombinacji. Czyli za pomocą 8 bitów (1 Bajta) można zapisać 256 różnych wartości. Poniżej zebrałem podstawowe typy zmiennych wraz z minimalną ilością pamięci zajmowaną przez nie.
 
-## int 2B printf/scanf: %d
+## int 2B lub 4B printf/scanf: %d
 Liczba całkowita. Wariacjami są `short` `long` `long long` o innych zakresach.
 
 ## float 4B printf/scanf: %f
