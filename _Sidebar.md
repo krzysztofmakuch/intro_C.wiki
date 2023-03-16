@@ -8,3 +8,4 @@
 * [Tablice 1](https://github.com/krzysztofmakuch/intro_C/wiki/Tablice)
 * [Praca z funkcjami](https://github.com/krzysztofmakuch/intro_C/wiki/Praca-z-funkcjami)
 * [Wskaźniki](https://github.com/krzysztofmakuch/intro_C/wiki/Wska%C5%BAniki)
+* [Tablice 2 i alokacja pamięci](https://github.com/krzysztofmakuch/intro_C/wiki/Tablice-2-i-alokacja-pami%C4%99ci)
