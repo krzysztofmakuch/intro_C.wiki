@@ -18,6 +18,7 @@ Powiedzmy, że mamy taki pseudokod:
                     temporary = array[0]
                     array[0] = array[1]
                     array[1] = temporary
+                i_loop = i_loop + 1
             i_start = i_start + 1
 
 Powyższy pseudokod przedstawia (najbardziej) naiwne sortowanie bąbelkowe jakiejś tablicy do kolejności rosnącej. Występują w nim aż 3 piętra: while, while, if, co czyni kod trudnym do zrozumienia. W rzeczywistości sortowanie bąbelkowe jest bardzo proste i polega na:
