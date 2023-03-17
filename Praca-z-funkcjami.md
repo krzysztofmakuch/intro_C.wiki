@@ -47,3 +47,7 @@ Powyższy pseudokod przedstawia naiwne sortowanie bąbelkowe jakiejś tablicy do
             array[i] = array[i+1]
             array[i+1] = temporary
 
+Oczywiście tutaj mamy rozbity stosunkowo prosty kod. Żeby porównać tablicę przed i po sortowaniu przydałoby się ją wypisać. Nie ma funkcji wypisującej tablice - trzeba sobie samemu taką napisać. Tutaj musielibyśmy wypisać tablicę 2 razy, więc nie ma sensu pisanie kodu dwa razy - funkcja pozwala na powtórzenie tego zadania tyle razy ile trzeba.
+
+### Łatwe debugowanie
+Jeżeli pomylicie się np. w iteratorze, w kodzie wyżej może być trudno zidentyfikować który to iterator. Jeżeli macie gotowe funkcje to możecie sprawdzić działanie każdej z niej z osobna.
