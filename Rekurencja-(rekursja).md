@@ -13,10 +13,9 @@ Czyli jedziemy w pętli na piechotę:
     }
 
 1. Rozwiązanie rekurencyjne
-Na początek zauważmy, że dodawanie liczb można zapisać tak:
+Na początek zauważmy, że dodawanie kolejnych liczb dodatnich można zapisać tak:
 
-> k0 = 1 <br/>
-> kn = kn-1 + kn   gdy    n>0
+> kn = kn-1 + kn   dla    n>0
 
 Taki zapis to nic innego jak rekurencja - odwołanie wzoru do samego siebie. W C trzeba napisać funkcję, która odwołuje się do samej siebie.
 
@@ -36,3 +35,7 @@ Taki zapis to nic innego jak rekurencja - odwołanie wzoru do samego siebie. W C
         p = sum_no(0);
         printf("%d\n", p);
     }
+
+W zależności od problemu łatwiej może być wymyślić rozwiązanie rekurencyjne bądź iteracyjne (Oczywiście w problemie powyżej najłatwiej użyć gotowego wzoru, ale nie zawsze macie taką możliwość). Zaletą rekursji jest właśnie ta łatwość rozwiązania wybranych problemów. 'Szkolnymi' problemami rozwiązywanymi rekurencyjnie jest silnia i ciąg fibonacciego.
+
+Teraz wada - spójrzcie na kod powyżej przestawiający dodawanie. W rozwiązaniu iteracyjnym w każdym kroku zmienna kn podstawiona jest przez zmienną kn + n, czyli cały czas zajęta jest taka sama ilość pamięci.
