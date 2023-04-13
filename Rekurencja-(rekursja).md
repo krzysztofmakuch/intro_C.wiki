@@ -38,4 +38,5 @@ Taki zapis to nic innego jak rekurencja - odwołanie wzoru do samego siebie. W C
 
 W zależności od problemu łatwiej może być wymyślić rozwiązanie rekurencyjne bądź iteracyjne (Oczywiście w problemie powyżej najłatwiej użyć gotowego wzoru, ale nie zawsze macie taką możliwość). Zaletą rekursji jest właśnie ta łatwość rozwiązania wybranych problemów. 'Szkolnymi' problemami rozwiązywanymi rekurencyjnie jest silnia i ciąg fibonacciego.
 
-Teraz wada - spójrzcie na kod powyżej przestawiający dodawanie. W rozwiązaniu iteracyjnym w każdym kroku zmienna kn podstawiona jest przez zmienną kn + n, czyli cały czas zajęta jest taka sama ilość pamięci.
+Teraz wada - spójrzcie na kod powyżej przestawiający dodawanie. W rozwiązaniu iteracyjnym w każdym kroku zmienna kn podstawiona jest przez zmienną kn + n, czyli cały czas zajęta jest taka sama ilość pamięci. w rozwiązaniu rekurenyjnym
+CDN....
