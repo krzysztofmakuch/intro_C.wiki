@@ -3,6 +3,7 @@ Powiedzmy, że chcecie policzyć sumę kolejnych liczb.
 Jak możemy rozwiązać taki problem...
 
 1. Rozwiązanie iteracyjne
+
 Czyli jedziemy w pętli na piechotę:
     while i <= n: 
     { k = k + i;
