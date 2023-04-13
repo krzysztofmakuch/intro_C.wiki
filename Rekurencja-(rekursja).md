@@ -15,7 +15,7 @@ Czyli jedziemy w pętli na piechotę:
 1. Rozwiązanie rekurencyjne
 Na początek zauważmy, że dodawanie kolejnych liczb dodatnich można zapisać tak:
 
-` k<sub>n</sub> = k<sub>n-1</sub> + k<sub>n</sub>   dla    n>0`
+k<sub>n</sub> = k<sub>n-1</sub> + k<sub>n</sub>   dla    n>0
 
 Taki zapis to nic innego jak rekurencja - odwołanie wzoru do samego siebie. W C trzeba napisać funkcję, która odwołuje się do samej siebie.
 
