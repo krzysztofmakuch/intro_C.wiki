@@ -18,20 +18,19 @@ Na początek zauważmy, że dodawanie liczb można zapisać tak:
 
 Taki zapis to nic innego jak rekurencja - odwołanie wzoru do samego siebie. W C trzeba napisać funkcję, która odwołuje się do samej siebie.
 
-#include  <stdio.h>
-
-int sum_no(int x)
-{
-    if (x > 0){
-    x = x + sum_no(x-1);
-    };
-    return x;
+    #include  <stdio.h>
     
-}
-    
-int main(void)
-{
-    int p;
-    p = sum_no(0);
-    printf("%d\n", p);
-}
+    int sum_no(int x)
+    {
+        if (x > 0){
+        x = x + sum_no(x-1);
+        };
+        return x;
+    }
+        
+    int main(void)
+    {
+        int p;
+        p = sum_no(0);
+        printf("%d\n", p);
+    }
