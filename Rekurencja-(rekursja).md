@@ -13,8 +13,8 @@ Czyli jedziemy w pętli na piechotę:
 1. Rozwiązanie rekurencyjne
 Na początek zauważmy, że dodawanie liczb można zapisać tak:
 
-k0 = 1 
+> k0 = 1 
 
-kn = kn-1 + kn   _gdy   _n>0
+> kn = kn-1 + kn   gdy    n>0
 
 Taki zapis to nic innego jak rekurencja - odwołanie wzoru do samego siebie. W C trzeba napisać funkcję, która odwołuje się do samej siebie.
