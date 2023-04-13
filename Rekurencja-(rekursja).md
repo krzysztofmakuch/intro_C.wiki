@@ -6,9 +6,9 @@ Jak możemy rozwiązać taki problem...
 
 Czyli jedziemy w pętli na piechotę:
 
-    while i <= n: 
-    { k = k + i;
-     ++i;}
+    while i <= n: {
+        k = k + i;
+        ++i;}
 
 1. Rozwiązanie rekurencyjne
 Na początek zauważmy, że dodawanie liczb można zapisać tak:
