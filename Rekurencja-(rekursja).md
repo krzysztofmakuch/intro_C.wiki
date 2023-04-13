@@ -6,9 +6,11 @@ Jak możemy rozwiązać taki problem...
 
 Czyli jedziemy w pętli na piechotę:
 
-    while i <= n: {
+    while i <= n: 
+    {
         k = k + i;
-        ++i;}
+        ++i;
+    }
 
 1. Rozwiązanie rekurencyjne
 Na początek zauważmy, że dodawanie liczb można zapisać tak:
@@ -24,7 +26,7 @@ Taki zapis to nic innego jak rekurencja - odwołanie wzoru do samego siebie. W C
     {
         if (x > 0){
         x = x + sum_no(x-1);
-        };
+        }
         return x;
     }
         
