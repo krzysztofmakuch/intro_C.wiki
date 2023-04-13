@@ -13,5 +13,6 @@ Instrukcja switch case może do pewnego stopnia zastąpić warunki if else. Zał
         
         default: 
         printf("co to za dzialanie?");
-        break;
     }
+
+Jak widać switch case case ... default to instrukcja wyboru. Tutaj wybieramy operator wczytany pod zmienną `add`. Jeżeli operator nie zostanie znaleziony w dostępnych "opcjach" to uruchomi się domyślny `default`. `switch` działa trochę jak pętla idąca po kolejnych przypadkach - dlatego każdy `case` powinien być zakończony `break` gwarantującym przerwanie sprawdzania warunków w `switch`. Jeżeli nie ma `break` to sprawdzanie pójdzie dalej - np. do `default`. 
