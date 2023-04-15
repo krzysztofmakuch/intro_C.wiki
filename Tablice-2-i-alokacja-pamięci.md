@@ -3,7 +3,7 @@ Dotychczas zajmowaliśmy się tablicami statycznymi o z góry zadanej wielkości
 1. Tablice z dynamicznie alokowaną pamięcią
 
 ### VLA
-Możliwe, że niektórzy z Was nieswiadomie użyli już tablic w ten sposób. VLA to nic innego jak tablica zainicjalizowana w ten sposób:
+Możliwe, że niektórzy z Was nieswiadomie użyli już tablic w ten sposób. VLA to nic innego jak tablica zainicjalizowana następująco:
 
     int len = 5;
     char arr[len] = {};
