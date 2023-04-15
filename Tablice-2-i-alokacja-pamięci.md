@@ -11,4 +11,4 @@ Możliwe, że niektórzy z Was nieswiadomie użyli już tablic w ten sposób. VL
 W zasadzie VLA nie różni się od tablicy statycznej. Długość podana jest zmienną, ale nadal - sama tablica ma zadaną wielkość. Ten typ tablic został wprowadzony w standardzie... nie pamiętam którym, ale w starszych kompilatorach go nie ma.
 
 ### Tablice dynamicznie alokowane
-To jest typ, który na prawdę nas interesuje.
+To jest sposób tworzenia tablic, który tak na prawdę nas interesuje.
