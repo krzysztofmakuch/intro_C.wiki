@@ -5,7 +5,7 @@ Osoby, które pracowały w Pythonie przywykły, że kod można zapisać kompletn
 * łatwego debugowania - czyli znajdywania błędów w mniejszych kawałkach kodu, którego zachowanie łatwo przewidzieć
 
 ### Automatyzacja
-Praktycznym przykładem są funkcje wbudowane, np `printf` - wielokrotnie w tekście chcecie wypisać jakieś dane. 
+Praktycznym przykładem są funkcje wbudowane, np `printf` - wielokrotnie w tekście chcecie wypisać jakieś dane. Inny przykład - w ćwiczeniach piszecie funkcję wypisującą wszystkie elementy tablicy o wielkości n, a następnie kilkukrotnie używacie tej funkcji do wypisywania tablic nieposortowanych  i posortowanych.
 
 ### Organizacja kodu
 Powiedzmy, że mamy taki pseudokod:
