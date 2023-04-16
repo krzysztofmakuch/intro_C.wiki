@@ -8,7 +8,15 @@ Możliwe, że niektórzy z Was nieswiadomie użyli już tablic w ten sposób. VL
     int len = 5;
     char arr[len] = {};
 
-W zasadzie VLA nie różni się od tablicy statycznej. Długość podana jest zmienną, ale nadal - sama tablica ma zadaną wielkość. Ten typ tablic został wprowadzony w standardzie... nie pamiętam którym, ale w starszych kompilatorach go nie ma.
+VLA jest podobne tablicy statycznej. Długość podana jest zmienną, ale nadal - sama tablica ma wielkość zadaną przez ilość elementów. Ten typ tablic został wprowadzony w standardzie... nie pamiętam którym, ale w starszych kompilatorach go nie ma.
 
 ### Tablice dynamicznie alokowane
-To jest sposób tworzenia tablic, który tak na prawdę nas interesuje.
+Jak już wiemy tablica to po prostu pewna przestrzeń w pamięci zarezerwowana na kolejne zmienne. Dlatego tablicę możemy zadeklarować bezpośrednio podając wskaźnik na określone miejsce i zajętość pamięci, za pomocą funkcji `malloc` lub `calloc`. 
+
+    int max = 11;
+    int *Arr = (int *)malloc(max*sizeof(int) );
+    for(int i = 0; i <max; ++i)
+    {
+        printf("%d\n", Arr[i]);
+    }
+
