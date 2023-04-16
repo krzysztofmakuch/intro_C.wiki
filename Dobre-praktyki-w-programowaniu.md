@@ -12,7 +12,7 @@ Dodatkowo kod napisany w postaci funkcji łatwiej jest debugować - znajdywać b
 
 Wyjątkiem są np. oczywiste iteratory. Zwyczajowo jeżeli zmienna nazywa się `i`,`j`, `k` to programista spodziewa się, ze będzie to iterator
 
-## W nazwach zmiennych i funkcji używamy jeżyka angielskiego
+## W nazwach zmiennych i funkcji używamy języka angielskiego
 Jeżeli napiszecie po polsku to programista patrząc w Wasz kod od razu powie, że jest źle. Po polsku mogą być komentarze - jak już muszą. Ale też nie jest to zalecane.
 
 ## Absolutnie zawsze korzystamy z komentarzy do objaśnienia funkcji, bloków które mają jakąkolwiek szansą być niejasne itd
