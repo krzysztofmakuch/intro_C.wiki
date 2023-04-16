@@ -1,4 +1,4 @@
-# Warunki if else if else
+# Warunki `if` `else if` `else`
 Warunek `if`/`else if`/`else` wygląda podobnie jak fukcja. To co ma się stać po pozytywnym zweryfikowaniu warunku znajduje się w klamrach. oczywiście spacje i entery nie mają znaczenia poza czytelnością kodu.
 
     if (a%2 == 0 & a != 0) 
