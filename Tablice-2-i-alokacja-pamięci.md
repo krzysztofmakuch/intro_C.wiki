@@ -26,3 +26,7 @@ Jak już wiemy tablica to po prostu pewna przestrzeń w pamięci zarezerwowana n
     {
         printf("%d\n", Arr[i]);
     }
+-------
+W budowie
+https://stackoverflow.com/questions/63825293/why-do-we-use-malloc-or-calloc-when-we-have-a-simpler-code-in-c
+-------
