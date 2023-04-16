@@ -11,7 +11,7 @@ Możliwe, że niektórzy z Was nieswiadomie użyli już tablic w ten sposób. VL
 VLA jest podobne tablicy statycznej. Długość podana jest zmienną, ale nadal - sama tablica ma wielkość zadaną przez ilość elementów. Ten typ tablic został wprowadzony w standardzie... nie pamiętam którym, ale w starszych kompilatorach go nie ma.
 
 ### Tablice dynamicznie alokowane
-Jak już wiemy tablica to po prostu pewna przestrzeń w pamięci zarezerwowana na kolejne zmienne. Dlatego tablicę możemy zadeklarować bezpośrednio podając wskaźnik na określone miejsce i zajętość pamięci, za pomocą funkcji `malloc` lub `calloc`. 
+Jak już wiemy tablica to po prostu pewna przestrzeń w pamięci zarezerwowana na kolejne zmienne. Dlatego tablicę możemy zadeklarować bezpośrednio podając wskaźnik na określone miejsce i zajętość pamięci, za pomocą funkcji `malloc` lub `calloc` z biblioteki '<stdlib.h>'. 
 
     int max = 11;
     int *Arr = (int *)malloc(max*sizeof(int) );
