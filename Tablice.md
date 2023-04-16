@@ -1,4 +1,4 @@
-Do tej pory pracowaliście z prostymi typami danych. Teraz spróbujemy je zorganizować w tablice - `array`. 
+Do tej pory pracowaliście z prostymi typami danych. Teraz spróbujemy je zorganizować w tablice - `array[]`. 
 
 
 Tablice w C zawierają tylko jeden typ zmiennych. Najprościej zadeklarować je w taki sposób:
