@@ -14,7 +14,7 @@ VLA jest podobne tablicy statycznej. Długość podana jest zmienną, ale nadal 
 Jak już wiemy tablica to po prostu pewna przestrzeń w pamięci zarezerwowana na kolejne zmienne. Dlatego tablicę możemy zadeklarować bezpośrednio podając wskaźnik na określone miejsce i zajętość pamięci, za pomocą funkcji `malloc` lub `calloc` z biblioteki `<stdlib.h>`. 
 
     int max = 11;
-    int *Arr = (int *)malloc(max*sizeof(int) );
+    int *Arr = (int *)malloc(max*sizeof(int) ); //bierze 1 argument - wielkosc tablicy
     for(int i = 0; i <max; ++i)
     {
         printf("%d\n", Arr[i]);
