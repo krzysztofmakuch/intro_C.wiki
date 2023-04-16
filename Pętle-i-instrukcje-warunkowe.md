@@ -56,4 +56,4 @@ Teraz proszę pomyśleć o tym w kontekście pętli `for`. To `for(i=0, i<4, i =
 
 Ale `for(i=0, i<4, i = ++i)` zawiesi pętlę w nieskończoność, bo za `i` podstawiamy cały czas tą samą wartość przed zmianą - a więc wartość `i = 0` i nie ulega zmianie mimo zastosowania operatora (tabela).
 
---i oraz i-- działają analogicznie, ale zmniejszają wartość iteratora o 1.
+`--i` oraz `i--` działają analogicznie, ale zmniejszają wartość iteratora o 1.
