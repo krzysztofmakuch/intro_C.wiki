@@ -1,1 +1,1 @@
-W budowie
+Wskaźniki (ang. pointers) to nic innego jak zmienne zawierające adresy w pamięci.
