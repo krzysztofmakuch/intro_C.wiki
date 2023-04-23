@@ -11,5 +11,5 @@
 * [Rekurencja (rekursja)](https://github.com/krzysztofmakuch/intro_C/wiki/Rekurencja-(rekursja))
 * [Wskaźniki](https://github.com/krzysztofmakuch/intro_C/wiki/Wska%C5%BAniki)
 * [Tablice 2 i alokacja pamięci](https://github.com/krzysztofmakuch/intro_C/wiki/Tablice-2-i-alokacja-pami%C4%99ci)
-* [scnaf, stringi i kłopoty z tym związane](https://github.com/krzysztofmakuch/intro_C/wiki/scnaf,-stringi-i-k%C5%82opoty-z-tym-zwi%C4%85zane)
+* [scanf, stringi i kłopoty z tym związane](https://github.com/krzysztofmakuch/intro_C/wiki/scanf,-stringi-i-k%C5%82opoty-z-tym-zwi%C4%85zane)
 * [Praca z danymi w plikach](https://github.com/krzysztofmakuch/intro_C/wiki/Praca-z-danymi-w-plikach)
