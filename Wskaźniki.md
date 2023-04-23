@@ -23,7 +23,8 @@ Jak opakujemy to w funkcję to dostaniemy coś w tym rodzaju (oczywiście adresy
 Wyjaśnienie:
 `printf("Wartosc x: %d\n", x)` - po prostu wartość `x`
 
-`printf("Wartosc pod adresem pamieci: %d\n", *na_x)` - to należy czytać jako wypisz liczbę całkowitą (`%d`) o wartości wskazanej przez wskaźnik `na_x` (`*na_x`). Gdyby nie było gwiazdki, czyli ("%d\n", na_x) to znaczyłoby: wypisz wartość całkowitą (system dziesiętny)(`%d`) we wskaźniku `na_x`. **Podana wartość będzie błędna**!
+`printf("Wartosc pod adresem pamieci: %d\n", *na_x)` - to należy czytać jako wypisz liczbę całkowitą (`%d`) o wartości wskazanej przez wskaźnik `na_x` (`*na_x`). 
+Gdyby nie było gwiazdki, czyli `("%d\n", na_x)` to znaczyłoby: wypisz wartość całkowitą (system dziesiętny)(`%d`) we wskaźniku `na_x`. **Podana wartość będzie błędna**!
 
 `printf("Adres w pamieci: %p\n", na_x)` - wypisz wartość (system szesnastkowy) we wskaźniku `na_x`
 
