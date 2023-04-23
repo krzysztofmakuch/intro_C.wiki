@@ -33,4 +33,4 @@ Gdyby nie było gwiazdki, czyli `("%d\n", na_x)` to znaczyłoby: wypisz wartoś�
 
 `printf("Adres wskaznika %p\n", &na_x)` - wypisz adres (`&`) wskaźnika `na_x`
 
-Proste? Proste. A przynajmniej nietrudne.
+Proste? Proste. A przynajmniej nietrudne. Pora zacząć wykorzystywać wskaźniki.
