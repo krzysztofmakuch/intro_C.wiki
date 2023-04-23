@@ -1,4 +1,4 @@
-Wróćmy na chwilę do kodu z rozdziało o dynamicznej alokacji pamięci. Poszerzymy go nieco o wypisywanie tego co wprowadzimy do scanf.
+Wróćmy na chwilę do kodu z rozdziału o dynamicznej alokacji pamięci. Poszerzymy go nieco o wypisywanie tego co wprowadzimy do scanf.
 
 
     #include  <stdio.h>
@@ -8,7 +8,7 @@ Wróćmy na chwilę do kodu z rozdziało o dynamicznej alokacji pamięci. Poszer
     int main(void)
     {
         int str_len = 15;
-        char* word = (char*)malloc((str_len+1)*sizeof(char));  //str_len+1 bo powinno byc miejsce na znak konca lini \0
+        char* word = (char*)malloc((str_len+1)*sizeof(char));  //str_len+1 bo powinno byc miejsce na znak konca linii \0
         
         printf("What's your name?\n");
         scanf("%s",str); //tutaj kryje sie pulapka zwiazana ze stosowaniem scanf
@@ -26,7 +26,7 @@ Wróćmy na chwilę do kodu z rozdziało o dynamicznej alokacji pamięci. Poszer
         printf("Hello %s\n", str);
         */
 
-        //fragment do odkomentowania - patrz tekst
+        //fragment do odkomentowania - patrz tekst ponizej
         /*
         int new_len = 30;
         word = (char*)realloc(word, (new_len+1)*sizeof(char));
