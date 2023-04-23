@@ -6,7 +6,10 @@ Przykładowo:
     int x = 6;
     //zeby zobaczyc jaki ma adres w pamieci zadeklarujemy wskaznik na zmienna typu calkowitego na_x:
     int* na_x; //do przypisania adresu zmiennej x uzyjemy &:
-    na_x = &x; //mozna tez po prostu int* na_x = &x czyli pod wskaznik na_x przypisz wartosc adresu w pamieci x
+    na_x = &x; 
+    /*mozna tez w jednej linijce: 
+    int* na_x = &x; //czyli pod wskaznik na_x przypisz wartosc adresu w pamieci zmiennej x
+    */
     //Wypiszmy wartosci:
     printf("Wartosc x: %d\n", x);
     printf("Wartosc pod adresem pamieci: %d\n", *na_x); //gwiazdka jest wazna
@@ -30,3 +33,4 @@ Gdyby nie było gwiazdki, czyli `("%d\n", na_x)` to znaczyłoby: wypisz wartoś�
 
 `printf("Adres wskaznika %p\n", &na_x)` - wypisz adres (`&`) wskaźnika `na_x`
 
+Proste? Proste. A przynajmniej nietrudne.
