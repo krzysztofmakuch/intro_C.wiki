@@ -43,8 +43,8 @@ Wróćmy na chwilę do kodu z rozdziało o dynamicznej alokacji pamięci. Poszer
 Najpierw zauważmy, że `scanf `przeczyta to co wpiszemy, ale tylko do pierwszej spacji. Czyli jeżeli wpiszemy `nie lubie programowania` to `scanf `przyjmie jedynie słowo `nie`.
 
 Wpiszcie:
-`abrakadabra `- string o długości 11 znaków
-`abrakadabrahokuspokusczarymary `- string o długości 30 znaków
+- `abrakadabra `- string o długości 11 znaków
+- `abrakadabrahokuspokusczarymary `- string o długości 30 znaków
 
 Pętla rzecz jasna urywa słowo po 15 znakach. Niezależnie co wpiszemy `printf `dla stringa wypisuje całe słowo. Zaraz - ale przecież zadeklarowaliśmy długość tablicy charów na 15...? Żeby było ciekawie odkomentujcie kod z `realloc` i spróbujcie podać za długiego stringa.
 
