@@ -46,7 +46,7 @@ Powiedzmy, że mamy kod jak poniżej. Na początku na imię przewidzieliśmy 15 
         //Gdybysmy teraz chcieli wczytaj jakis tekst do naszej tablicy charow to mozemy:
         /*
         printf("What's your name?\n");
-        scanf("%s",str); 
+        scanf("%s",word); 
         
         //zeby zwiekszyc ilosc pamieci przypisanej dla zmiennej str:
         int new_len = 30;
