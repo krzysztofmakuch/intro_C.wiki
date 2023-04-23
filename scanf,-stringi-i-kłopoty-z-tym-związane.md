@@ -24,14 +24,7 @@ Wróćmy na chwilę do kodu z rozdziału o dynamicznej alokacji pamięci. Poszer
         
         //lub prosciej
         printf("Hello %s\n", word);
-        
-
-        //fragment do odkomentowania - patrz tekst ponizej
-        /*
-        int new_len = 30;
-        word = (char*)realloc(word, (new_len+1)*sizeof(char));
-        */
-        
+                
         //zeby zwolnic miejsce w pamieci - ale nie wyczyscic - dealokujemy:
         free(word);
 
@@ -46,7 +39,7 @@ Wpiszcie:
 - `abrakadabra `- string o długości 11 znaków
 - `abrakadabrahokuspokusczarymary `- string o długości 30 znaków
 
-Pętla rzecz jasna urywa słowo po 15 znakach. Niezależnie co wpiszemy `printf `dla stringa wypisuje całe słowo. Zaraz - ale przecież zadeklarowaliśmy długość tablicy charów na 15...? Żeby było ciekawie odkomentujcie kod z `realloc` i spróbujcie podać za długiego stringa.
+Pętla rzecz jasna urywa słowo po 15 znakach. Niezależnie co wpiszemy `printf `dla stringa wypisuje całe słowo. Zaraz - ale przecież zadeklarowaliśmy długość tablicy charów na 15+koniec stringa...? 
 
 Wniosek jest prosty - `scanf `potrafi wczytać za długiego stringa, zapisując miejsce w pamięci, którego nie powinien ruszać. Wykracza to poza ramy tego kursu, ale należy o tym pamiętać.
 
