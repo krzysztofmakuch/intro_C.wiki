@@ -24,6 +24,7 @@ Jak opakujemy to w funkcję to dostaniemy coś w tym rodzaju (oczywiście adresy
     Adres wskaznika 0x7ffc101398c0
 
 Wyjaśnienie:
+
 `printf("Wartosc x: %d\n", x)` - po prostu wartość `x`
 
 `printf("Wartosc pod adresem pamieci: %d\n", *na_x)` - to należy czytać jako wypisz liczbę całkowitą (`%d`) o wartości wskazanej przez wskaźnik `na_x` (`*na_x`). 
@@ -32,5 +33,9 @@ Gdyby nie było gwiazdki, czyli `("%d\n", na_x)` to znaczyłoby: wypisz wartoś�
 `printf("Adres w pamieci: %p\n", na_x)` - wypisz adres (system szesnastkowy) we wskaźniku `na_x`
 
 `printf("Adres wskaznika %p\n", &na_x)` - wypisz adres (`&`) wskaźnika `na_x`
+
+
+***
+
 
 Proste? Proste. A przynajmniej nietrudne. Pora zacząć wykorzystywać wskaźniki.
