@@ -58,6 +58,7 @@ Powiedzmy, że mamy kod jak poniżej. Na początku na imię przewidzieliśmy 15 
         return 0;
     }
 
+W napisanym powyżej kodzie, konkretnie w `scanf `kryje się pułapka opisana w następnym rozdziale instrukcji. 
 
 ### free
 C nie zwalnia automatycznie pamięci po wykorzystaniu. Do tego celu musimy sami zdealokować pamięć korzystając z funkcji free, użytej powyżej, na końcu programu. Jest to niezmiernie istotne, ponieważ jeżeli nie zwolnimy pamięci to w czasie działania programu, w pewnym momencie może nam jej zwyczajnie zabraknąć.
