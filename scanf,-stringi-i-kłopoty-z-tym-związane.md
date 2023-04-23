@@ -18,12 +18,12 @@ Wróćmy na chwilę do kodu z rozdziału o dynamicznej alokacji pamięci. Poszer
         printf("Hello ");
         for(int i =0; i<str_len; ++i)
         {
-            printf("%c",str[i]);
+            printf("%c",word[i]);
         }
         printf("\n");
         
         //lub prosciej
-        printf("Hello %s\n", str);
+        printf("Hello %s\n", word);
         
 
         //fragment do odkomentowania - patrz tekst ponizej
