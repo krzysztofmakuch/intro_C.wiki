@@ -44,7 +44,7 @@ Powiedzmy, że mamy kod jak poniżej. Na początku na imię przewidzieliśmy 15 
         char* word = (char*)malloc((str_len+1)*sizeof(char));  //str_len+1 bo powinno byc miejsce na znak konca lini \0
         
         //Gdybysmy teraz chcieli wczytaj jakis tekst do naszej tablicy charow to mozemy:
-        /*
+        
         printf("What's your name?\n");
         scanf("%s",word); 
         
