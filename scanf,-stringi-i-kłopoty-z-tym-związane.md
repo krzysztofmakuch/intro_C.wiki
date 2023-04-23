@@ -24,7 +24,7 @@ Wróćmy na chwilę do kodu z rozdziału o dynamicznej alokacji pamięci. Poszer
         
         //lub prosciej
         printf("Hello %s\n", str);
-        */
+        
 
         //fragment do odkomentowania - patrz tekst ponizej
         /*
