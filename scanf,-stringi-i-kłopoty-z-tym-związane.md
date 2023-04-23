@@ -11,7 +11,7 @@ Wróćmy na chwilę do kodu z rozdziału o dynamicznej alokacji pamięci. Poszer
         char* word = (char*)malloc((str_len+1)*sizeof(char));  //str_len+1 bo powinno byc miejsce na znak konca linii \0
         
         printf("What's your name?\n");
-        scanf("%s",str); //tutaj kryje sie pulapka zwiazana ze stosowaniem scanf
+        scanf("%s",word); //tutaj kryje sie pulapka zwiazana ze stosowaniem scanf
         //prawidlowo powinno byc scanf("%15s",str)
         
         //trudniej:
